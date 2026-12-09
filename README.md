@@ -8,7 +8,7 @@ passages on a topic, through an interactive prompt.
 
 ```powershell
 pip install -r requirements-dev.txt
-python train.py                  # ~4 min on CPU, writes artifacts/model.pt
+python train.py                  # ~8 min on CPU, writes artifacts/model.pt
 python chat.py                   # interactive prompt in the terminal
 streamlit run streamlit_app.py   # web app at http://localhost:8501
 python -m pytest -q              # run the tests

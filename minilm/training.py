@@ -17,7 +17,7 @@ from .vocab import Vocabulary
 
 @dataclass(frozen=True)
 class TrainConfig:
-    steps: int = 1000
+    steps: int = 2000
     batch_size: int = 32
     learning_rate: float = 1e-3
     weight_decay: float = 0.1
