@@ -1,0 +1,231 @@
+# Custom training corpus for the mini Transformer language model.
+# Format: a line "## <topic>" starts a topic section. Paragraphs are separated
+# by blank lines. Lines starting with a single "#" are comments.
+
+## animals
+The cat sat on the mat. The cat is a small animal that loves to sleep in warm places. Cats have soft fur, sharp claws and very good eyes. A cat can see well in the dark and hunts small animals at night.
+
+The dog is a loyal friend to people. Dogs love to run, play and guard the home. A dog can learn many tricks when it is trained with patience. Many families keep a dog as a happy and faithful pet.
+
+The elephant is the largest animal that lives on land. Elephants have long trunks, big ears and strong tusks. An elephant uses its trunk to drink water, pick up food and greet other elephants. Elephants live in groups and care for their young.
+
+The lion is known as the king of the jungle. Lions live in groups called prides on the open grasslands. The male lion has a large mane around its head. Lions hunt together and rest in the shade for most of the day.
+
+Birds are animals with feathers and wings. Most birds can fly high in the sky. Birds build nests in trees to keep their eggs safe. The small bird sings a sweet song in the early morning.
+
+Fish live in rivers, lakes and the sea. A fish breathes through its gills and swims with its fins. Some fish are very small, and some fish are larger than a boat. The ocean is home to many colorful fish.
+
+The horse is a strong and fast animal. People have used horses to travel, to carry heavy loads and to work on farms. A horse eats grass and hay. Horses can sleep while they are standing up.
+
+Bees are small insects that live in large groups called colonies. Bees fly from flower to flower to collect nectar and pollen. They use the nectar to make sweet honey. Bees help plants grow by carrying pollen between flowers.
+
+The rabbit is a gentle animal with long ears and a short tail. Rabbits eat grass, leaves and fresh carrots. A rabbit can hop very fast to escape from danger. Rabbits live in burrows under the ground.
+
+Animals need food, water and shelter to survive. Some animals eat plants, and some animals eat other animals. Every animal plays an important role in nature. We should protect animals and the places where they live.
+
+## flowers
+The rose is a beautiful flower with soft petals and a sweet smell. Roses can be red, white, pink or yellow. A rose plant has sharp thorns on its stem. People give roses to show love and friendship.
+
+The sunflower is a tall flower with bright yellow petals. A young sunflower turns its face to follow the sun across the sky. Sunflowers produce many seeds that birds and people like to eat. A field of sunflowers looks like a sea of gold.
+
+The lotus is a lovely flower that grows in ponds and lakes. The lotus rises from the mud and opens clean and bright above the water. In many cultures the lotus is a symbol of purity and peace. Its large green leaves float on the surface of the water.
+
+Tulips are colorful flowers that bloom in the spring. Tulips have smooth petals shaped like a cup. They grow from bulbs that are planted in the ground in autumn. Gardens full of tulips attract many visitors every year.
+
+Flowers are the colorful part of a plant. A flower has petals, a stem, leaves and roots. Flowers make seeds so that new plants can grow. Bees and butterflies visit flowers to drink sweet nectar.
+
+The jasmine is a small white flower with a strong and pleasant smell. Jasmine flowers often bloom in the evening. People use jasmine to make perfume and tea. The sweet smell of jasmine fills the garden at night.
+
+The daisy is a simple flower with white petals and a yellow center. Daisies grow in fields, meadows and gardens. Children like to make chains with daisies in the summer. The daisy opens in the morning and closes at night.
+
+Flowers need sunlight, water and good soil to grow. A gardener waters the flowers every morning. When flowers bloom, the garden becomes bright and full of color. Flowers make people happy and bring beauty to the world.
+
+The orchid is an elegant flower with unusual shapes. Orchids come in many colors such as purple, white and pink. Some orchids grow on the branches of trees in the rain forest. Orchids need care, light and water to bloom.
+
+## nature
+Nature is the world around us. Nature includes the mountains, rivers, forests, oceans and the sky. Plants and animals are a part of nature. People should respect nature and keep it clean.
+
+The forest is full of tall trees and green plants. Many animals and birds live in the forest. Trees give us fresh air, shade and wood. The forest is quiet and peaceful in the early morning.
+
+The river flows from the mountains to the sea. A river gives water to plants, animals and people. Farmers use river water to grow crops in their fields. The sound of a flowing river is calm and relaxing.
+
+Mountains are high and rocky lands that rise above the earth. Some mountains are covered with snow all year. People climb mountains to enjoy the fresh air and the beautiful view. Many rivers begin in the mountains.
+
+The ocean is a huge body of salt water. The ocean covers most of the surface of the earth. Many plants and animals live deep in the ocean. Waves move across the ocean and crash on the sandy beach.
+
+Rain is water that falls from the clouds. Rain helps plants grow and fills rivers and lakes. After the rain, a colorful rainbow may appear in the sky. The smell of the earth after the rain is fresh and sweet.
+
+The sun gives light and heat to the earth. Plants use sunlight to make their food. The sun rises in the east in the morning and sets in the west in the evening. Without the sun, there would be no life on earth.
+
+The seasons change throughout the year. In spring, flowers bloom and trees grow new leaves. Summer is warm and sunny, and autumn brings falling leaves. Winter is cold, and in some places snow covers the ground.
+
+Trees are very important for the earth. Trees clean the air and give us oxygen to breathe. The roots of trees hold the soil and stop floods. We should plant more trees to protect nature for the future.
+
+## technology
+Technology is the use of science to solve problems and make life easier. Technology helps people work, learn and communicate. Computers, phones and the internet are examples of technology. Technology changes the way we live every day.
+
+A computer is a machine that processes information. A computer can store data, solve problems and run many programs. People use computers to write, design, play games and learn. Computers have become faster and smaller over the years.
+
+The internet connects computers all over the world. With the internet, people can send messages, share ideas and find information quickly. Students use the internet to learn new skills. The internet has made the world feel smaller.
+
+A smartphone is a small computer that fits in a pocket. People use smartphones to call friends, take photos and browse the internet. A smartphone has many apps for music, maps and news. Smartphones help people stay connected wherever they go.
+
+Artificial intelligence is a field of computer science. Artificial intelligence helps machines learn from data and make decisions. A language model can read text and predict the next word. Artificial intelligence is used in search, translation and voice assistants.
+
+A robot is a machine that can do tasks on its own. Robots help people build cars, clean floors and explore space. Some robots can walk, talk and recognize faces. Robots are useful for work that is dangerous or difficult for people.
+
+Programming is the process of writing instructions for a computer. A programmer writes code to build apps, games and websites. Programming teaches people to think clearly and solve problems step by step. Many students learn programming at school today.
+
+Electric cars run on batteries instead of fuel. Electric cars are quiet and do not pollute the air. People charge electric cars at home or at charging stations. Electric cars are an important technology for a cleaner future.
+
+Technology must be used wisely and safely. People should protect their passwords and personal information on the internet. Spending too much time on screens can be harmful to health. Good technology should help people and protect the earth.
+
+## education
+Education is the process of learning knowledge and skills. Education helps people understand the world and build a better life. Schools, teachers and books are important parts of education. Every child has the right to a good education.
+
+A school is a place where students learn and grow. At school, students study subjects such as reading, mathematics and science. Students also make friends and learn to work together. A good school helps every student discover their talents.
+
+A teacher guides students and helps them learn. A good teacher is patient, kind and encourages students to ask questions. Teachers explain difficult ideas in simple ways. Students remember a good teacher for the rest of their lives.
+
+Books are a great source of knowledge. Reading books helps students learn new words and new ideas. A library is a quiet place full of books for everyone. Reading every day makes the mind strong and creative.
+
+Mathematics is the study of numbers, shapes and patterns. Students learn to add, subtract, multiply and divide. Mathematics helps people solve problems in daily life. Engineers and scientists use mathematics every day.
+
+Science helps us understand how the world works. Students do experiments to learn about plants, animals, water and light. Science teaches students to observe, ask questions and find answers. Many great inventions came from the study of science.
+
+Online learning allows students to study from home. Students use computers and the internet to attend classes and watch lessons. Online learning makes education available to people in many places. It helps students learn at their own pace.
+
+Good study habits help students succeed. Students should study every day, take short breaks and get enough sleep. Asking questions in class helps students understand the lesson. Practice and hard work make learning easier over time.
+
+Learning never stops. People keep learning new skills throughout their lives. Education opens doors to new jobs and new opportunities. A curious mind and a love of learning lead to success.
+
+## space
+Space is the vast area beyond the sky of the earth. Space contains stars, planets, moons and galaxies. There is no air to breathe in space. Scientists use telescopes to study space and learn about the universe.
+
+The moon is the closest neighbor of the earth in space. The moon moves around the earth and reflects light from the sun. The moon has many craters on its surface. Astronauts have walked on the moon and brought back rocks.
+
+The sun is a star at the center of our solar system. Eight planets move around the sun. The earth is the third planet from the sun. The sun is so large that more than a million earths could fit inside it.
+
+Stars are huge balls of hot gas that shine in the night sky. Some stars are much bigger and brighter than the sun. Groups of stars form shapes that people call constellations. On a clear night, you can see thousands of stars in the sky.
+
+Astronauts are people who travel into space. Astronauts train for many years before they go on a mission. In space, astronauts float because there is very little gravity. They live and work on the space station high above the earth.
+
+Mars is called the red planet because of its red soil. Scientists send robots to Mars to study its rocks and weather. Mars has the tallest mountain in the solar system. One day people may travel to Mars and live there.
+
+## health
+Good health is important for a happy life. To stay healthy, people should eat good food, drink clean water and exercise every day. Sleep helps the body rest and grow strong. A healthy body and a healthy mind work together.
+
+Exercise keeps the body strong and active. Walking, running, swimming and playing games are good forms of exercise. Exercise makes the heart strong and helps people feel happy. Children should play outside every day.
+
+Eating fruits and vegetables keeps the body healthy. Fruits and vegetables give the body vitamins and minerals. People should eat less sugar and drink more water. A balanced diet gives energy for work and study.
+
+Washing hands with soap and water helps stop the spread of germs. People should wash their hands before eating and after playing outside. Brushing teeth twice a day keeps the teeth clean and strong. Good habits protect our health every day.
+
+## food
+Food gives the body energy to work, learn and play. Rice, bread, fruits, vegetables and milk are common foods. People in different countries eat many different kinds of food. Sharing food with family and friends brings people together.
+
+Fruits are sweet and healthy foods that grow on plants and trees. Apples, bananas, mangoes and oranges are popular fruits. Fruits are full of vitamins and water. Many people eat fresh fruit for breakfast.
+
+Vegetables are healthy foods that come from plants. Carrots, potatoes, tomatoes and spinach are common vegetables. Vegetables can be cooked in soups, curries and salads. Eating vegetables every day keeps the body strong.
+
+Bread is made from flour, water and yeast. The baker mixes the dough and bakes the bread in a hot oven. Fresh bread smells warm and delicious. People eat bread with butter, jam or soup.
+
+# ---------------------------------------------------------------------------
+# Additional paragraphs (corpus v2). Topic headers may repeat.
+# ---------------------------------------------------------------------------
+
+## animals
+The owl is a bird that is awake at night. Owls have large eyes and can turn their heads very far. An owl flies silently through the dark forest to catch mice. In many stories, the owl is a symbol of wisdom.
+
+The cow is a gentle farm animal that eats grass all day. Farmers keep cows for their milk. Milk from cows is used to make butter, cheese and yogurt. A cow spends many hours resting and chewing its food.
+
+Butterflies are insects with large and colorful wings. A butterfly begins its life as a small caterpillar. The caterpillar eats leaves, grows bigger and then changes into a butterfly. Butterflies visit gardens to drink nectar from flowers.
+
+The dolphin is a clever animal that lives in the sea. Dolphins swim in groups and talk to each other with clicks and whistles. A dolphin must come up to the surface to breathe air. Dolphins are known to be playful and friendly to people.
+
+## flowers
+The marigold is a bright orange and yellow flower. Marigolds are easy to grow and bloom for many months. People use marigolds to decorate homes and temples during festivals. Gardeners plant marigolds to keep some insects away from vegetables.
+
+The lily is a graceful flower with large petals. Lilies grow from bulbs and bloom in the summer. A white lily is often a symbol of peace. The sweet smell of lilies fills the room when they are placed in a vase.
+
+A flower garden needs careful planning. The gardener chooses flowers that bloom at different times of the year. Tall flowers are planted at the back and small flowers at the front. With water, sunlight and care, the garden blooms from spring to autumn.
+
+Some flowers open only at night. The moonflower opens its white petals after the sun sets. Night flowers often have a strong smell that guides moths to their nectar. By morning, many of these flowers close again.
+
+## nature
+The desert is a dry land that gets very little rain. Days in the desert are hot, and nights can be very cold. Cactus plants store water in their thick stems. Camels can walk across the desert for days without drinking water.
+
+A lake is a large body of water surrounded by land. Fish, frogs and ducks live in and around the lake. In the evening, the calm water of the lake reflects the colors of the sky. People visit lakes to swim, fish and enjoy the quiet view.
+
+The wind is moving air. A soft wind cools us on a hot day, and a strong wind can shake the trees. People use the wind to sail boats and to make electricity. Before a storm, the wind often becomes cold and strong.
+
+Clouds are made of tiny drops of water floating in the sky. White clouds float slowly on a sunny day. Dark clouds often bring rain and thunder. When the sun shines through the rain, we may see a rainbow.
+
+Pollution harms the air, the water and the land. Smoke from factories and cars makes the air dirty. Plastic waste can end up in rivers and the ocean. We can protect nature by saving energy, planting trees and recycling waste.
+
+## technology
+A camera is a device that captures pictures. Early cameras used film, but modern cameras store photos as digital files. Today, most smartphones have good cameras. People use cameras to save memories and share them with friends.
+
+Solar panels turn sunlight into electricity. They are placed on roofs and in large open fields. Solar energy is clean and does not pollute the air. Many homes and schools now use solar panels to save energy.
+
+Video calls let people see and talk to each other from far away. Families use video calls to stay in touch with relatives in other countries. Teachers use video calls to hold online classes. A video call needs a camera, a microphone and the internet.
+
+A website is a collection of pages on the internet. People visit websites to read news, shop, learn and play games. Programmers build websites with code. A good website is fast, safe and easy to use.
+
+Data is information that computers can store and process. Companies use data to understand what people need. Artificial intelligence learns patterns from large amounts of data. Keeping data safe and private is very important.
+
+## education
+A classroom is a place where students and a teacher learn together. The classroom has desks, chairs, a board and books. Students listen, ask questions and share ideas in the classroom. A bright and friendly classroom helps everyone learn.
+
+Exams help students and teachers see what has been learned. Students prepare for exams by reading, revising and practicing questions. A calm mind and good sleep help students do well in exams. Mistakes in exams show what we need to learn next.
+
+Learning a new language opens the door to new people and cultures. Students learn new words, practice speaking and read simple stories. Listening to songs and talking with friends makes language learning fun. Many people speak two or more languages.
+
+Art and music are important parts of education. Drawing and painting help students express their feelings. Music teaches rhythm, patience and teamwork. Art and music make students more creative and confident.
+
+Homework helps students practice what they learned in class. Students should finish their homework carefully and on time. Parents can help by giving children a quiet place to study. Regular practice at home makes lessons easier to understand.
+
+## space
+The solar system has eight planets that move around the sun. Mercury is the closest planet to the sun, and Neptune is the farthest. Jupiter is the largest planet in the solar system. The earth is the only planet known to have life.
+
+A galaxy is a huge group of stars, gas and dust held together by gravity. Our solar system is part of a galaxy called the Milky Way. There are billions of galaxies in the universe. On a dark night, the Milky Way looks like a bright band across the sky.
+
+A telescope helps people see objects that are very far away. Telescopes collect light from stars, planets and galaxies. Some telescopes are on mountains, and some are in space. Space telescopes take clear pictures of the universe.
+
+Rockets carry astronauts and satellites into space. A rocket burns fuel to push itself up from the ground at great speed. Rockets must travel very fast to escape the pull of the earth. Today, some rockets can land again and be used many times.
+
+Satellites are machines that move around the earth in space. Satellites help us watch the weather, use maps and make phone calls. Some satellites take pictures of the earth from far above. The moon is a natural satellite of the earth.
+
+Comets are balls of ice, dust and rock that travel around the sun. When a comet comes close to the sun, it forms a long and bright tail. Some comets can be seen from the earth without a telescope. Scientists study comets to learn how the solar system began.
+
+Gravity is the force that pulls objects toward each other. Gravity keeps our feet on the ground and holds the moon near the earth. The sun's gravity keeps the planets moving around it. On the moon, gravity is weaker, so astronauts can jump very high.
+
+## health
+Sleep is very important for good health. During sleep, the body rests, repairs itself and grows. Children need more sleep than adults. Going to bed at the same time every night helps people sleep well.
+
+Drinking enough water keeps the body healthy. Water helps the body stay cool and carries food to every part of the body. People should drink more water on hot days and after exercise. Clean water is one of the most important needs of life.
+
+A doctor helps people stay healthy and get better when they are sick. Doctors listen to patients, check their bodies and give medicine. People should visit a doctor for regular check ups. Nurses work with doctors to care for patients in hospitals.
+
+Mental health is as important as physical health. Talking to friends and family helps people feel better when they are sad. Rest, exercise and hobbies reduce stress. It is good to ask for help when we feel worried or alone.
+
+Yoga is a gentle exercise that joins the body and the mind. Yoga includes stretching, balance and slow breathing. Practicing yoga every day makes the body flexible and the mind calm. Many people do yoga in the morning to start the day with energy.
+
+Fresh air and sunlight are good for health. Playing outside helps children grow strong and happy. Sunlight helps the body make vitamin D for strong bones. Spending time in nature reduces stress and improves our mood.
+
+Vaccines protect people from many serious diseases. A vaccine teaches the body how to fight germs. Doctors give vaccines to babies, children and adults. Vaccines have saved millions of lives around the world.
+
+## food
+Rice is one of the most important foods in the world. Rice grows in wet fields called paddies. People eat rice with vegetables, lentils, fish or meat. In many countries, a meal is not complete without rice.
+
+Milk is a healthy drink that comes from cows, goats and buffaloes. Milk contains calcium, which makes bones and teeth strong. Cheese, butter, curd and yogurt are made from milk. Many children drink a glass of milk every morning.
+
+Cooking is the art of preparing food. Cooks use heat to boil, fry, bake and roast food. Spices such as pepper, turmeric and cumin add flavor and color. Cooking together with family is a happy way to spend time.
+
+Breakfast is the first meal of the day. A good breakfast gives energy for work and school. Eggs, fruit, milk, bread and porridge are healthy breakfast foods. People who eat breakfast often feel more active in the morning.
+
+Honey is a sweet food made by bees from the nectar of flowers. People use honey in tea, on bread and in desserts. Honey can stay fresh for a very long time. Bees store honey in their hive to eat during the winter.
+
+Farmers grow the food that we eat every day. They plant seeds, water the crops and protect them from pests. At harvest time, farmers collect grains, fruits and vegetables. We should thank farmers and never waste food.
+
+Soup is a warm and healthy food. People make soup with vegetables, water, salt and spices. A hot bowl of soup is comforting on a cold day. Soup is easy to eat when a person is sick.

@@ -1,0 +1,8 @@
+# Runtime dependencies (used by Streamlit Community Cloud).
+# The extra index serves CPU-only PyTorch wheels (~200 MB instead of several GB
+# of CUDA libraries), which keeps the cloud install small and fast.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.2
+streamlit>=1.50
+pandas>=2.0
+altair>=5.0
