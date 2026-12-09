@@ -20,8 +20,17 @@ st.set_page_config(page_title="Mini Transformer LM", layout="wide")
 
 
 @st.cache_resource(show_spinner="Loading model...")
+def _load_cached(path: str, size: int, modified_ns: int) -> Bundle:
+    # size and modified_ns are part of the cache key only: when a new
+    # model.pt is pulled into a running app, the key changes and it reloads.
+    return load_bundle(path)
+
+
 def get_bundle() -> Bundle:
-    return load_bundle(MODEL_PATH)
+    if not MODEL_PATH.is_file():
+        raise FileNotFoundError(f"No trained model at {MODEL_PATH}")
+    stat = MODEL_PATH.stat()
+    return _load_cached(str(MODEL_PATH), stat.st_size, stat.st_mtime_ns)
 
 
 def sampling_controls() -> SamplingConfig:
